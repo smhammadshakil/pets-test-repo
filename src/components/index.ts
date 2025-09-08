@@ -1,0 +1,1 @@
+export { PetProfilesComponent } from './PetProfilesComponent';
